@@ -1,0 +1,6 @@
+# PlatformIO
+.pio
+.build
+libdeps
+.vscode/.cache
+.vscode/*.json
